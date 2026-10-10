@@ -1,0 +1,6 @@
+; Starting parameters inherited from original report; DO NOT claim v2 optimization.
+; All other inputs use default values in v2.
+InpFastEMA=30
+InpSlowEMA=200
+InpSL_ATR=2.0
+InpRewardRisk=2.5
